@@ -1,0 +1,21 @@
+MENSAJE PARA EMERGENT / DOLA
+
+Usa exclusivamente el contenido de este paquete. Descarta todos los fragmentos anteriores.
+
+Objetivo:
+1. Mantener exactamente la landing pública y su estética kintsugi.
+2. Completar la conexión dinámica con Supabase.
+3. Probar el panel y corregir solamente errores reales.
+4. No crear tablas alternativas.
+5. No renombrar las tablas canónicas.
+6. No incorporar el PDF pesado; el catálogo se carga desde el panel después de comprimirlo.
+
+Tablas canónicas:
+campañas, productos, campana_productos, envio_gratis, config_textos, enlaces, secciones, metricas, prospectos.
+
+Entrega final esperada:
+- proyecto ejecutable;
+- instrucciones para Supabase;
+- acceso /admin;
+- publicación Netlify;
+- guía breve para cambiar cada campaña.
